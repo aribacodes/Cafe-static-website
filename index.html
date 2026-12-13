@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Veloura Café — Coffee, Slowly Made</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                Veloura
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">Our Story</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html">Space</a></li>
+                <li><a href="contact.html">Visit</a></li>
+            </ul>
+
+            <a href="menu.html" class="nav-button">
+                Explore Menu
+            </a>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO -->
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <span class="hero-eyebrow">
+                    SPECIALTY COFFEE · JAIPUR
+                </span>
+
+                <h1>
+                    Coffee,
+                    <em>slowly made.</em>
+                </h1>
+
+                <p>
+                    A warm corner for good coffee, thoughtful food,
+                    and conversations that linger.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="menu.html" class="btn">
+                        Explore Menu
+                    </a>
+
+                    <a href="about.html" class="text-link">
+                        Discover Veloura ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-bottom">
+
+                <span>
+                    EST. 2024
+                </span>
+
+                <span>
+                    C-SCHEME · JAIPUR
+                </span>
+
+                <span>
+                    09 AM — 11 PM
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTRO -->
+
+        <section class="home-intro">
+
+            <div class="section-label">
+                WELCOME TO VELOURA
+            </div>
+
+            <div class="intro-content">
+
+                <h2>
+                    More than coffee.
+                    <em>A place to stay awhile.</em>
+                </h2>
+
+                <div class="intro-copy">
+
+                    <p>
+                        Veloura is built around the simple pleasure of
+                        slowing down. Handcrafted coffee, fresh desserts,
+                        warm light, and a space designed for unhurried moments.
+                    </p>
+
+                    <a href="about.html" class="arrow-link">
+                        Our Story
+                        <span>↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURED -->
+
+        <section class="featured">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">
+                        FROM THE BAR
+                    </span>
+
+                    <h2>
+                        A few
+                        <em>favourites.</em>
+                    </h2>
+                </div>
+
+                <a href="menu.html" class="arrow-link">
+                    Full Menu
+                    <span>↗</span>
+                </a>
+
+            </div>
+
+
+            <div class="featured-grid">
+
+                <article class="featured-card featured-large">
+
+                    <div class="featured-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=2070&auto=format&fit=crop"
+                            alt="Caramel latte"
+                        >
+                    </div>
+
+                    <div class="featured-info">
+
+                        <span>
+                            01 · SIGNATURE
+                        </span>
+
+                        <h3>
+                            Caramel Latte
+                        </h3>
+
+                        <p>
+                            Rich espresso, creamy milk and caramel foam.
+                        </p>
+
+                        <strong>
+                            ₹220
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="featured-card">
+
+                    <div class="featured-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1974&auto=format&fit=crop"
+                            alt="Freshly brewed coffee"
+                        >
+                    </div>
+
+                    <div class="featured-info">
+
+                        <span>
+                            02 · CLASSIC
+                        </span>
+
+                        <h3>
+                            Cappuccino
+                        </h3>
+
+                        <p>
+                            Silky milk foam over classic Italian coffee.
+                        </p>
+
+                        <strong>
+                            ₹180
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="featured-card">
+
+                    <div class="featured-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1488477181946-6428a0291777?q=80&w=1974&auto=format&fit=crop"
+                            alt="Tiramisu cheesecake"
+                        >
+                    </div>
+
+                    <div class="featured-info">
+
+                        <span>
+                            03 · DESSERT
+                        </span>
+
+                        <h3>
+                            Tiramisu Cheesecake
+                        </h3>
+
+                        <p>
+                            Tiramisu flavours layered into creamy cheesecake.
+                        </p>
+
+                        <strong>
+                            ₹280
+                        </strong>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- QUOTE -->
+
+        <section class="home-quote">
+
+            <div class="quote-mark">
+                “
+            </div>
+
+            <blockquote>
+                The best moments are often the ones
+                <em>we don't rush.</em>
+            </blockquote>
+
+            <span>
+                — VELOURA CAFÉ
+            </span>
+
+        </section>
+
+
+        <!-- CTA -->
+
+        <section class="home-cta">
+
+            <div>
+
+                <span class="section-label">
+                    COME BY
+                </span>
+
+                <h2>
+                    Your table
+                    <em>is waiting.</em>
+                </h2>
+
+            </div>
+
+            <a href="contact.html" class="btn dark-btn">
+                Find Us
+                <span>↗</span>
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <div>
+                <a href="index.html" class="footer-logo">
+                    Veloura
+                </a>
+
+                <p>
+                    Coffee, slowly made.
+                </p>
+            </div>
+
+            <div class="footer-links">
+
+                <a href="about.html">Our Story</a>
+                <a href="menu.html">Menu</a>
+                <a href="gallery.html">Space</a>
+                <a href="contact.html">Visit</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 Veloura Café
+            </span>
+
+            <span>
+                Jaipur, Rajasthan
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    
+
+</body>
+</html>
